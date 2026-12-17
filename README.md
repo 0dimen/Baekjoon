@@ -33,4 +33,4 @@
 | `js/` | JavaScript 풀이 |
 | `ALKONFest/` | 교내 알고리즘 대회 문제 풀이 |
 
-파일 이름은 백준 문제 번호입니다. `jungol_`은 정올, `sw_`와 `ss_`는 SW Expert Academy 문제입니다.
+파일 이름은 백준 문제 번호입니다. `jungol_`은 정올, `ss_`는 SW Expert Academy 문제입니다.
