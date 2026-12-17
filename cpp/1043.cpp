@@ -23,7 +23,7 @@ int main(){
         tPersons.insert(truePerson);
     }
 
-    for(int n =0; n<=tNum; n++){ // connection, isChecked 초기화
+    for(int n =0; n<=N; n++){ // isChecked 초기화
         isChecked.push_back(false);
     }
     

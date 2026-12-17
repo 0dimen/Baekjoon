@@ -36,8 +36,10 @@ class MinHeap {
     var targetIdx = this.heap.length - 1;
     var parentIdx = this.getParentIndex(targetIdx);
     while (targetIdx > 0 && this.heap[parentIdx][0] > this.heap[targetIdx][0]) {
-      this.heap.push(this.heap[parentIdx]);
-      this.heap[parentIdx] = this.heap[targetIdx];
+      [this.heap[parentIdx], this.heap[targetIdx]] = [
+        this.heap[targetIdx],
+        this.heap[parentIdx],
+      ];
       targetIdx = parentIdx;
       parentIdx = this.getParentIndex(targetIdx);
     }
